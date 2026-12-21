@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Palette (Dark Mode) -->
+    <color name="primary">#7C9BFF</color>
+    <color name="primary_dark">#5C7CFA</color>
+    <color name="on_primary">#0B173D</color>
+    <color name="primary_container">#24356B</color>
+    <color name="on_primary_container">#DCE4FF</color>
+
+    <color name="secondary">#34D399</color>
+    <color name="on_secondary">#052E1E</color>
+    <color name="secondary_container">#123D2E</color>
+    <color name="on_secondary_container">#A7F3D0</color>
+
+    <color name="tertiary">#FBBF24</color>
+    <color name="on_tertiary">#3B2600</color>
+    <color name="tertiary_container">#42300E</color>
+    <color name="on_tertiary_container">#FDE68A</color>
+
+    <color name="error">#F87171</color>
+    <color name="on_error">#450A0A</color>
+    <color name="error_container">#4C1D1D</color>
+    <color name="on_error_container">#FECACA</color>
+
+    <!-- Neutrals & Surfaces (Dark Mode) -->
+    <color name="background">#0F1420</color>
+    <color name="surface">#181F30</color>
+    <color name="surface_elevated">#1E273B</color>
+    <color name="surface_variant">#232C42</color>
+    <color name="nav_surface">#141A29</color>
+    <color name="nav_indicator">#24356B</color>
+
+    <color name="text_primary">#EEF2FF</color>
+    <color name="text_secondary">#A6B0C8</color>
+    <color name="text_muted">#74809C</color>
+    <color name="outline">#2A344D</color>
+    <color name="outline_strong">#3B4866</color>
+
+    <!-- Priority & Status Colors -->
+    <color name="priority_high">#F87171</color>
+    <color name="priority_high_bg">#421F23</color>
+    <color name="priority_medium">#FBBF24</color>
+    <color name="priority_medium_bg">#3D2E10</color>
+    <color name="priority_low">#34D399</color>
+    <color name="priority_low_bg">#12382B</color>
+
+    <color name="status_overdue">#F87171</color>
+    <color name="status_overdue_bg">#421F23</color>
+    <color name="status_today">#FBBF24</color>
+    <color name="status_today_bg">#3D2E10</color>
+    <color name="status_upcoming">#7C9BFF</color>
+    <color name="status_upcoming_bg">#22305C</color>
+    <color name="status_done">#34D399</color>
+    <color name="status_done_bg">#12382B</color>
+
+    <!-- Hero Gradient -->
+    <color name="hero_start">#2A449E</color>
+    <color name="hero_end">#3B5BDB</color>
+    <color name="hero_surface_overlay">#24FFFFFF</color>
+</resources>

@@ -1,0 +1,339 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@page {
+    size: A4 portrait;
+    margin: 8mm 10mm 8mm 10mm;
+}
+* { box-sizing: border-box; }
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #1A2033;
+    font-size: 8.2pt;
+    line-height: 1.32;
+    margin: 0;
+    padding: 0;
+}
+.page {
+    page-break-after: always;
+    position: relative;
+}
+.page:last-child { page-break-after: auto; }
+
+.banner {
+    background: linear-gradient(135deg, #3B5BDB, #5C7CFA);
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+}
+.banner .kicker {
+    font-size: 7pt;
+    text-transform: uppercase;
+    letter-spacing: 0.9px;
+    background: rgba(255,255,255,0.2);
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 99px;
+    margin-bottom: 4px;
+}
+.banner h1 {
+    font-size: 16pt;
+    margin: 1px 0 3px 0;
+    line-height: 1.15;
+}
+.banner .sub {
+    font-size: 8.6pt;
+    opacity: 0.94;
+}
+.meta-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    margin-bottom: 8px;
+}
+.meta-box {
+    background: #F5F7FC;
+    border: 1px solid #DDE2EE;
+    border-radius: 7px;
+    padding: 4px 8px;
+}
+.meta-box .lbl { font-size: 6.4pt; text-transform: uppercase; color: #5C667E; letter-spacing: 0.4px; }
+.meta-box .val { font-size: 7.8pt; font-weight: 600; color: #1A2033; margin-top: 1px; }
+
+h2 {
+    font-size: 10.5pt;
+    color: #2B44B3;
+    border-bottom: 1.5px solid #E7ECFF;
+    padding-bottom: 2px;
+    margin: 7px 0 4px 0;
+}
+h3 {
+    font-size: 8.6pt;
+    color: #1A2033;
+    margin: 5px 0 2px 0;
+}
+p { margin: 2px 0 4px 0; }
+ul { margin: 2px 0 4px 0; padding-left: 15px; }
+li { margin-bottom: 1.5px; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 4px 0 6px 0;
+    font-size: 7.3pt;
+}
+th {
+    background: #3B5BDB;
+    color: #fff;
+    text-align: left;
+    padding: 3.5px 5px;
+    font-weight: 600;
+}
+td {
+    border: 1px solid #DDE2EE;
+    padding: 3px 5px;
+    vertical-align: top;
+}
+tr:nth-child(even) td { background: #F8FAFE; }
+
+.shot-row {
+    display: grid;
+    gap: 8px;
+    margin: 5px 0;
+}
+.shot-row.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.shot-row.cols-2 { grid-template-columns: repeat(2, 1fr); }
+.shot-row.cols-4 { grid-template-columns: repeat(4, 1fr); }
+.shot-card {
+    background: #F5F7FC;
+    border: 1px solid #DDE2EE;
+    border-radius: 8px;
+    padding: 5px;
+    text-align: center;
+}
+.shot-card img {
+    width: 100%;
+    max-height: 225px;
+    object-fit: contain;
+    border-radius: 5px;
+    border: 1px solid #CBD5E1;
+    background: #fff;
+}
+.shot-card.tall img { max-height: 255px; }
+.shot-card.land img { max-height: 150px; }
+.shot-card .cap {
+    font-size: 7pt;
+    color: #475569;
+    margin-top: 3px;
+    font-weight: 600;
+}
+
+.code-card {
+    margin: 4px 0 5px 0;
+    text-align: center;
+}
+.code-card img {
+    width: 100%;
+    max-height: 225px;
+    object-fit: contain;
+    border-radius: 7px;
+    border: 1px solid #334155;
+}
+.code-card .cap {
+    font-size: 7pt;
+    color: #475569;
+    margin-top: 2px;
+    font-weight: 600;
+}
+
+.swatch-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 7px;
+    margin: 6px 0;
+}
+.swatch {
+    border: 1px solid #DDE2EE;
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 7.3pt;
+}
+.swatch .chip { height: 22px; }
+.swatch .info { padding: 4px 6px; background: #fff; }
+.swatch .name { font-weight: 600; color: #1A2033; }
+.swatch .hex { color: #5C667E; font-family: Consolas, monospace; font-size: 7pt; }
+
+.callout {
+    background: #E7ECFF;
+    border-left: 4px solid #3B5BDB;
+    border-radius: 6px;
+    padding: 7px 10px;
+    font-size: 8.2pt;
+    margin: 6px 0;
+}
+.callout.warn {
+    background: #FFF7ED;
+    border-left-color: #D97706;
+}
+.callout.ok {
+    background: #ECFDF5;
+    border-left-color: #0CA678;
+}
+.pass {
+    background: #D8F5EA;
+    color: #08543E;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 99px;
+    font-size: 7pt;
+    display: inline-block;
+}
+.footer-note {
+    font-size: 7.2pt;
+    color: #64748B;
+    border-top: 1px solid #DDE2EE;
+    padding-top: 4px;
+    margin-top: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.card-box {
+    background: #F8FAFE;
+    border: 1px solid #DDE2EE;
+    border-radius: 8px;
+    padding: 8px 10px;
+}
+code {
+    font-family: Consolas, monospace;
+    background: #EDF0F7;
+    padding: 1px 4px;
+    border-radius: 4px;
+    font-size: 7.8pt;
+}
+</style></head><body>
+
+<div class="page">
+  <div class="banner">
+    <div class="kicker">YuvaIntern • Android App Development Winter Internship</div>
+    <h1>Week 3 Report: Working Android Application</h1>
+    <div class="sub">Project: <strong>Student Task Planner</strong> — Full CRUD Logic, Validation &amp; Offline SharedPreferences Storage</div>
+  </div>
+
+  <div class="meta-grid">
+    <div class="meta-box"><div class="lbl">Intern Name</div><div class="val">[Enter Your Full Name]</div></div>
+    <div class="meta-box"><div class="lbl">Language &amp; Build</div><div class="val">Java 11 • Gradle Kotlin DSL</div></div>
+    <div class="meta-box"><div class="lbl">SDK Range</div><div class="val">Min API 24 • Target SDK 37</div></div>
+    <div class="meta-box"><div class="lbl">APK Size (Debug)</div><div class="val">8.09 MB (Offline, No Ads)</div></div>
+  </div>
+
+  <h2>1. Architecture &amp; Modular Java Package Structure</h2>
+  <p>The application strictly uses <strong>Java</strong> for all application logic (verified by <code>:app:compileDebugKotlin NO-SOURCE</code>) and <strong>XML</strong> for all layouts and resources, with Kotlin DSL used solely for Gradle build scripts. Business logic, persistence, validation, and UI adapters are cleanly decoupled into reusable packages:</p>
+  <table>
+    <tr><th style="width:28%">Class / Resource</th><th style="width:16%">Layer</th><th>Responsibility</th></tr>
+    <tr><td><code>model/Task.java</code></td><td>Data Model</td><td>Represents a task (UUID id, title, description, ISO dueDate, subject, priority, completed, timestamps) with <code>toJson()</code> / <code>fromJson()</code> helpers.</td></tr>
+    <tr><td><code>data/TaskStorageManager.java</code></td><td>Persistence</td><td>Manages offline <code>SharedPreferences</code> CRUD, JSON serialization, defensive corruption recovery, sorting, sample loader, storage metrics, and user preferences.</td></tr>
+    <tr><td><code>adapter/TaskAdapter.java</code></td><td>UI Adapter</td><td>Reusable <code>ListAdapter</code> with <code>DiffUtil</code> powering both Home preview and full Task List with priority bars, status pills, edit, delete, and checkbox callbacks.</td></tr>
+    <tr><td><code>util/TaskValidator.java</code></td><td>Validation</td><td>Pure Java validator checking empty/whitespace/length rules for title, description, and ISO due date (shared by UI and JVM JUnit tests).</td></tr>
+    <tr><td><code>util/DateUtils.java</code></td><td>Utility</td><td>Strict <code>yyyy-MM-dd</code> parsing, relative labels (<em>Overdue</em>, <em>Due Today</em>, <em>Tomorrow</em>), display formatting, and time-of-day greetings.</td></tr>
+    <tr><td><code>util/NavHelper.java</code>, <code>ThemeHelper.java</code>, <code>UiUtils.java</code></td><td>Helpers</td><td>DRY bottom-nav wiring, persisted Light/Dark/System theme application, edge-to-edge system bar insets, and toolbar back navigation.</td></tr>
+    <tr><td><code>MainActivity</code>, <code>AddTaskActivity</code>, <code>TaskListActivity</code>, <code>SettingsActivity</code>, <code>AboutActivity</code></td><td>Screens (5)</td><td>Complete functional UI implementing dashboard stats, add/edit CRUD forms, live search/filter/sort list, theme/data settings, and app info.</td></tr>
+  </table>
+
+  <h2>2. Core Implemented Features (Week 3 Checklist)</h2>
+  <div class="two-col">
+    <div class="card-box">
+      <ul>
+        <li><strong>Add Tasks:</strong> Title, optional description, due date picker + quick chips, subject, and priority.</li>
+        <li><strong>Display All Tasks:</strong> Sorted RecyclerView with live counts and color-coded status pills.</li>
+        <li><strong>Edit Tasks:</strong> Full edit mode pre-populates all fields, shows completion switch &amp; past-date warning.</li>
+      </ul>
+    </div>
+    <div class="card-box">
+      <ul>
+        <li><strong>Delete with Confirmation:</strong> Material alert dialog + instant <strong>Undo</strong> Snackbar restores deleted task.</li>
+        <li><strong>Complete / Pending Toggle:</strong> One-tap checkbox with strikethrough styling &amp; live Home % update.</li>
+        <li><strong>Input Validation:</strong> Inline errors prevent blank, too-short, or oversized inputs from saving.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>3. Genuine Code Snapshot — Data Model (<code>Task.java</code>)</h2>
+  <div class="code-card">
+    <img src="file:///c:/Users/HP/AndroidStudioProjects/StudentTaskPlanner/docs/code_snapshots/code_task_model.png">
+    <div class="cap">Snapshot 1: JSON Serialization &amp; Safe Deserialization inside model/Task.java</div>
+  </div>
+  <div class="footer-note"><span>Student Task Planner — YuvaIntern Week 3 Implementation Report</span><span>Page 1 of 3</span></div>
+</div>
+
+<div class="page">
+  <h2>4. Offline Persistence with <code>SharedPreferences</code></h2>
+  <p>To keep the app 100% offline with zero external database setup or paid cloud services, <code>TaskStorageManager</code> persists all tasks inside a private preference file named <code>student_task_planner_prefs</code> (<code>Context.MODE_PRIVATE</code>). Tasks are serialized into a compact JSON array under the key <code>tasks_json</code>, while user preferences use primitive keys:</p>
+  <table>
+    <tr><th style="width:26%">Preference Key</th><th style="width:14%">Type</th><th>Purpose / Default</th></tr>
+    <tr><td><code>tasks_json</code></td><td>String (JSON)</td><td>JSON array of all saved <code>Task</code> objects (default <code>"[]"</code>). Committed synchronously via <code>commit()</code> to guarantee immediate durability before process exit.</td></tr>
+    <tr><td><code>student_name</code></td><td>String</td><td>Personalized Home greeting name (default <code>"Student"</code>).</td></tr>
+    <tr><td><code>theme_mode</code></td><td>String</td><td><code>SYSTEM</code>, <code>LIGHT</code>, or <code>DARK</code> — applied on startup before <code>super.onCreate()</code>.</td></tr>
+    <tr><td><code>default_priority</code></td><td>String</td><td>Default chip selection when adding a task (<code>HIGH</code>/<code>MEDIUM</code>/<code>LOW</code>).</td></tr>
+    <tr><td><code>default_sort</code></td><td>String</td><td>Preferred list order (<code>DUE_DATE</code>, <code>PRIORITY</code>, <code>TITLE</code>, or <code>RECENT</code>).</td></tr>
+    <tr><td><code>show_completed_home</code></td><td>Boolean</td><td>Controls whether finished tasks appear in Home preview (default <code>true</code>).</td></tr>
+  </table>
+  <div class="callout">
+    <strong>Crash &amp; Data-Loss Protection:</strong> Reading corrupt or unexpected JSON inside <code>getAllTasks()</code> is wrapped in a guarded <code>try/catch (JSONException)</code> returning an empty list instead of crashing. Editing/deleting creates defensive copies (<code>task.copy()</code>), preventing accidental in-memory mutation. Live storage usage (e.g., <em>"6 tasks saved • 1.7 KB offline"</em>) is visible in Settings.
+  </div>
+
+  <h2>5. Genuine Code Snapshots — Storage &amp; Adapter</h2>
+  <div class="code-card">
+    <img src="file:///c:/Users/HP/AndroidStudioProjects/StudentTaskPlanner/docs/code_snapshots/code_storage_manager.png">
+    <div class="cap">Snapshot 2: SharedPreferences CRUD &amp; Corruption Recovery in data/TaskStorageManager.java</div>
+  </div>
+  <div class="code-card">
+    <img src="file:///c:/Users/HP/AndroidStudioProjects/StudentTaskPlanner/docs/code_snapshots/code_task_adapter.png">
+    <div class="cap">Snapshot 3: Reusable DiffUtil TaskAdapter Binding in adapter/TaskAdapter.java</div>
+  </div>
+  <div class="footer-note"><span>Student Task Planner — YuvaIntern Week 3 Implementation Report</span><span>Page 2 of 3</span></div>
+</div>
+
+<div class="page">
+  <h2>6. Genuine XML Layout Snapshot (<code>item_task.xml</code>)</h2>
+  <div class="code-card">
+    <img src="file:///c:/Users/HP/AndroidStudioProjects/StudentTaskPlanner/docs/code_snapshots/code_item_task_xml.png">
+    <div class="cap">Snapshot 4: Reusable MaterialCardView Task Row with Priority Bar &amp; Checkbox (res/layout/item_task.xml)</div>
+  </div>
+
+  <h2>7. Live Working Features — Edit, Actions &amp; Safe Delete</h2>
+  <div class="shot-row cols-3">
+    <div class="shot-card">
+      <img src="file:///c:/Users/HP/AndroidStudioProjects/StudentTaskPlanner/docs/screenshots/06_edit_task.png">
+      <div class="cap">Fig 1: Edit Mode &amp; Past-Date Warning</div>
+    </div>
+    <div class="shot-card">
+      <img src="file:///c:/Users/HP/AndroidStudioProjects/StudentTaskPlanner/docs/screenshots/06b_edit_task_actions.png">
+      <div class="cap">Fig 2: Complete Switch, Update &amp; Delete</div>
+    </div>
+    <div class="shot-card">
+      <img src="file:///c:/Users/HP/AndroidStudioProjects/StudentTaskPlanner/docs/screenshots/07_delete_dialog.png">
+      <div class="cap">Fig 3: Delete Confirmation Dialog</div>
+    </div>
+  </div>
+
+  <h2>8. Build Verification, Project &amp; APK Locations</h2>
+  <table>
+    <tr><th style="width:28%">Artifact / Verification</th><th>Path or Status</th></tr>
+    <tr><td>Android Studio Project Root</td><td><code>C:\Users\HP\AndroidStudioProjects\StudentTaskPlanner</code></td></tr>
+    <tr><td>Debug APK Output</td><td><code>...\app\build\outputs\apk\debug\app-debug.apk</code> (8,478,683 bytes / 8.09 MB)</td></tr>
+    <tr><td>Build Verification</td><td><code>.\gradlew.bat assembleDebug testDebugUnitTest</code> → <strong>BUILD SUCCESSFUL</strong></td></tr>
+    <tr><td>Java/XML Purity Check</td><td><code>:app:compileDebugKotlin NO-SOURCE</code> — Zero Kotlin app files, zero Compose, zero Firebase</td></tr>
+    <tr><td>GitHub / Drive Submission Link</td><td><em>[Paste your uploaded GitHub repository or Google Drive APK link here]</em></td></tr>
+  </table>
+
+  <div class="callout ok">
+    <strong>Week 3 Completion Summary:</strong> All core features — adding, viewing, editing, deleting (with confirmation &amp; Undo), completing/reopening, searching, filtering, sorting, input validation, empty-state handling, and persistent <code>SharedPreferences</code> storage — are fully implemented, compiled, and verified on Android 15.
+  </div>
+
+  <div class="footer-note"><span>Student Task Planner — YuvaIntern Week 3 Implementation Report</span><span>Page 3 of 3</span></div>
+</div>
+</body></html>

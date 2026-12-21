@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle geometric backdrop -->
+    <path
+        android:fillColor="#29FFFFFF"
+        android:pathData="M28,26 L80,26 A10,10 0 0,1 90,36 L90,82 A10,10 0 0,1 80,92 L28,92 A10,10 0 0,1 18,82 L18,36 A10,10 0 0,1 28,26 Z" />
+    <!-- Clipboard Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,28 L72,28 A6,6 0 0,1 78,34 L78,76 A6,6 0 0,1 72,82 L36,82 A6,6 0 0,1 30,76 L30,34 A6,6 0 0,1 36,28 Z" />
+    <!-- Clipboard Clip -->
+    <path
+        android:fillColor="#DDE4FF"
+        android:pathData="M45,23 L63,23 A3,3 0 0,1 66,26 L66,31 A3,3 0 0,1 63,34 L45,34 A3,3 0 0,1 42,31 L42,26 A3,3 0 0,1 45,23 Z" />
+    <!-- Task Checkmark Line 1 -->
+    <path
+        android:fillColor="#0CA678"
+        android:pathData="M38,47 L42,51 L49,43"
+        android:strokeColor="#0CA678"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.5" />
+    <path
+        android:fillColor="#3B5BDB"
+        android:pathData="M53,45 L69,45 A2,2 0 0,1 71,47 L71,47 A2,2 0 0,1 69,49 L53,49 A2,2 0 0,1 51,47 L51,47 A2,2 0 0,1 53,45 Z" />
+    <!-- Task Checkmark Line 2 -->
+    <path
+        android:fillColor="#0CA678"
+        android:pathData="M38,60 L42,64 L49,56"
+        android:strokeColor="#0CA678"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.5" />
+    <path
+        android:fillColor="#8A9BFF"
+        android:pathData="M53,58 L69,58 A2,2 0 0,1 71,60 L71,60 A2,2 0 0,1 69,62 L53,62 A2,2 0 0,1 51,60 L51,60 A2,2 0 0,1 53,58 Z" />
+    <!-- Task Line 3 -->
+    <path
+        android:fillColor="#DDE2EE"
+        android:pathData="M38,70 L64,70 A2,2 0 0,1 66,72 L66,72 A2,2 0 0,1 64,74 L38,74 A2,2 0 0,1 36,72 L36,72 A2,2 0 0,1 38,70 Z" />
+</vector>

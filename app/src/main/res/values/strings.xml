@@ -1,0 +1,167 @@
+<resources>
+    <string name="app_name">Student Task Planner</string>
+    <string name="app_tagline">Plan smarter. Study calmer. Finish on time.</string>
+    <string name="app_version_label">Version 1.0 (Build 1)</string>
+    <string name="offline_badge">100% Offline • Java &amp; XML</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting_format">%1$s, %2$s</string>
+    <string name="home_progress_title">Study Progress</string>
+    <string name="home_progress_subtitle">%1$d of %2$d tasks completed</string>
+    <string name="home_progress_empty">Add your first task to start tracking progress</string>
+    <string name="stat_total">Total</string>
+    <string name="stat_pending">Pending</string>
+    <string name="stat_completed">Done</string>
+    <string name="overdue_banner_singular">1 task is overdue</string>
+    <string name="overdue_banner_plural">%1$d tasks are overdue</string>
+    <string name="quick_add_task">Add Task</string>
+    <string name="quick_view_tasks">View All Tasks</string>
+    <string name="section_upcoming">Upcoming Tasks</string>
+    <string name="action_see_all">See all</string>
+    <string name="empty_home_title">You\'re all caught up!</string>
+    <string name="empty_home_subtitle">Tap below to add an assignment, exam, or study goal.</string>
+    <string name="action_add_first_task">Add First Task</string>
+    <string name="action_load_samples">Load Sample Tasks</string>
+    <string name="cd_add_task">Add new task</string>
+
+    <!-- Add / Edit Task Screen -->
+    <string name="title_add_task">Add Task</string>
+    <string name="title_edit_task">Edit Task</string>
+    <string name="hint_task_title">Task title *</string>
+    <string name="helper_task_title">E.g., Submit Physics Lab Report</string>
+    <string name="hint_task_description">Description (optional)</string>
+    <string name="helper_task_description">Add notes, chapter numbers, or submission details</string>
+    <string name="label_due_date">Due Date *</string>
+    <string name="hint_select_date">Tap to pick a date</string>
+    <string name="chip_today">Today</string>
+    <string name="chip_tomorrow">Tomorrow</string>
+    <string name="chip_next_week">Next Week</string>
+    <string name="warning_past_date">This date is in the past — the task will be marked Overdue.</string>
+    <string name="label_subject">Subject / Category</string>
+    <string name="label_priority">Priority Level</string>
+    <string name="priority_high">High</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_low">Low</string>
+    <string name="subject_general">General</string>
+    <string name="subject_math">Math</string>
+    <string name="subject_science">Science</string>
+    <string name="subject_coding">Coding</string>
+    <string name="subject_english">English</string>
+    <string name="subject_exam">Exam</string>
+    <string name="label_mark_completed">Mark task as completed</string>
+    <string name="action_save_task">Save Task</string>
+    <string name="action_update_task">Update Task</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_undo">Undo</string>
+    <string name="error_title_empty">Please enter a task title.</string>
+    <string name="error_title_short">Title must be at least 2 characters.</string>
+    <string name="error_title_long">Title cannot exceed 80 characters.</string>
+    <string name="error_desc_long">Description cannot exceed 300 characters.</string>
+    <string name="error_date_empty">Please select a due date.</string>
+    <string name="error_date_invalid">Please choose a valid date.</string>
+    <string name="msg_task_added">Task added successfully!</string>
+    <string name="msg_task_updated">Task updated successfully!</string>
+    <string name="msg_task_deleted">Task deleted</string>
+    <string name="msg_task_restored">Task restored</string>
+    <string name="msg_task_completed">Marked as completed</string>
+    <string name="msg_task_pending">Marked as pending</string>
+    <string name="msg_task_not_found">Task could not be found.</string>
+    <string name="dialog_discard_title">Discard changes?</string>
+    <string name="dialog_discard_message">You have unsaved changes. Leave without saving?</string>
+    <string name="action_discard">Discard</string>
+    <string name="action_keep_editing">Keep Editing</string>
+
+    <!-- Task List Screen -->
+    <string name="title_task_list">My Tasks</string>
+    <string name="hint_search_tasks">Search tasks by title, note or subject…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_completed">Completed</string>
+    <string name="filter_overdue">Overdue</string>
+    <string name="filter_high">High</string>
+    <string name="action_sort">Sort</string>
+    <string name="sort_title">Sort tasks by</string>
+    <string name="sort_due_date">Due date (soonest first)</string>
+    <string name="sort_priority">Priority (high to low)</string>
+    <string name="sort_name">Title (A to Z)</string>
+    <string name="sort_recent">Recently created</string>
+    <string name="empty_list_title">No tasks yet</string>
+    <string name="empty_list_subtitle">Stay organized by adding assignments, lectures, and exam deadlines.</string>
+    <string name="empty_filter_title">No matching tasks</string>
+    <string name="empty_filter_subtitle">Try changing your search keyword or filter chip.</string>
+    <string name="dialog_delete_title">Delete task?</string>
+    <string name="dialog_delete_message">Are you sure you want to delete \"%1$s\"?</string>
+    <string name="cd_edit_task">Edit task</string>
+    <string name="cd_delete_task">Delete task</string>
+    <string name="cd_toggle_complete">Toggle task completion</string>
+    <string name="cd_clear_search">Clear search</string>
+
+    <!-- Settings Screen -->
+    <string name="title_settings">Settings</string>
+    <string name="section_personalization">Personalization</string>
+    <string name="pref_student_name">Student Name</string>
+    <string name="pref_student_name_hint">Shown in your Home Screen greeting</string>
+    <string name="default_student_name">Student</string>
+    <string name="dialog_name_title">Your Name</string>
+    <string name="hint_your_name">Enter your name</string>
+    <string name="action_save">Save</string>
+    <string name="error_name_empty">Name cannot be empty.</string>
+    <string name="msg_name_saved">Name updated</string>
+
+    <string name="section_appearance">Appearance</string>
+    <string name="pref_theme">App Theme</string>
+    <string name="theme_system">Follow System</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_dark">Dark Mode</string>
+
+    <string name="section_preferences">Task Preferences</string>
+    <string name="pref_default_priority">Default Priority</string>
+    <string name="pref_default_sort">Default Sort Order</string>
+    <string name="pref_show_completed_home">Show completed tasks on Home</string>
+    <string name="pref_show_completed_home_sub">Display recently finished tasks in the preview list</string>
+
+    <string name="section_data">Offline Data &amp; Storage</string>
+    <string name="pref_storage_info">Local Storage Usage</string>
+    <string name="pref_load_samples">Load Sample Student Tasks</string>
+    <string name="pref_load_samples_sub">Adds 5 realistic sample tasks for testing</string>
+    <string name="pref_clear_completed">Clear Completed Tasks</string>
+    <string name="pref_clear_completed_sub">Removes all finished tasks permanently</string>
+    <string name="pref_clear_all">Delete All Tasks</string>
+    <string name="pref_clear_all_sub">Wipes your entire task list from this device</string>
+    <string name="dialog_clear_completed_title">Clear completed tasks?</string>
+    <string name="dialog_clear_completed_msg">Remove all %1$d completed tasks? Pending tasks will stay safe.</string>
+    <string name="dialog_clear_all_title">Delete all tasks?</string>
+    <string name="dialog_clear_all_msg">This will permanently remove all %1$d saved tasks from SharedPreferences. This cannot be undone.</string>
+    <string name="msg_samples_loaded">Added %1$d sample tasks</string>
+    <string name="msg_no_completed_to_clear">There are no completed tasks to clear.</string>
+    <string name="msg_completed_cleared">Cleared %1$d completed tasks</string>
+    <string name="msg_all_cleared">All tasks deleted</string>
+    <string name="msg_no_tasks_to_clear">Your task list is already empty.</string>
+    <string name="pref_about_app">About Student Task Planner</string>
+    <string name="pref_about_app_sub">Version info, tech stack &amp; internship details</string>
+
+    <!-- About Screen -->
+    <string name="title_about">About</string>
+    <string name="about_overview_title">About the App</string>
+    <string name="about_overview_body">Student Task Planner is a lightweight, distraction-free offline organizer built to help students stay on top of assignments, lab records, projects, and exam prep — with zero internet, zero sign-in, and zero clutter.</string>
+    <string name="about_features_title">Key Features</string>
+    <string name="about_feat_1">Create, edit, search, filter, and organize tasks by subject &amp; priority</string>
+    <string name="about_feat_2">Smart due date badges highlight Overdue, Today, and Upcoming deadlines</string>
+    <string name="about_feat_3">Track completion progress visually from the Home dashboard</string>
+    <string name="about_feat_4">Automatic offline persistence using Android SharedPreferences</string>
+    <string name="about_feat_5">Clean Material 3 interface with full Light &amp; Dark theme support</string>
+    <string name="about_tech_title">Technical Stack</string>
+    <string name="about_tech_body">Language: Java 11\nUI Layouts: Android XML Views &amp; Material 3\nBuild System: Gradle (Kotlin DSL)\nLocal Storage: SharedPreferences (JSON)\nCompatibility: Android 7.0 (API 24) – Target SDK 37\nArchitecture: 100% Offline • No Ads • No Cloud</string>
+    <string name="about_internship_title">Internship Project</string>
+    <string name="about_internship_body">Developed as part of the YuvaIntern Android App Development Winter Internship.\n\n• Week 2: Five-screen UI/UX design &amp; navigation\n• Week 3: Full CRUD implementation &amp; offline persistence\n• Week 4: Testing, refinements &amp; Play Store documentation</string>
+    <string name="about_privacy_title">Privacy First</string>
+    <string name="about_privacy_body">All tasks and settings remain stored locally on your device. No personal information is collected, transmitted, or shared with external servers.</string>
+    <string name="about_footer">Built with care for students • Student Task Planner v1.0</string>
+</resources>

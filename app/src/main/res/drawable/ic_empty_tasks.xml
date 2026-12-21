@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="112dp"
+    android:height="112dp"
+    android:viewportWidth="112"
+    android:viewportHeight="112">
+    <!-- Soft outer circle -->
+    <path
+        android:fillColor="@color/primary_container"
+        android:pathData="M56,10 A46,46 0 1,0 56,102 A46,46 0 1,0 56,10 Z" />
+    <!-- Clipboard Card -->
+    <path
+        android:fillColor="@color/surface"
+        android:pathData="M36,28 L76,28 A6,6 0 0,1 82,34 L82,82 A6,6 0 0,1 76,88 L36,88 A6,6 0 0,1 30,82 L30,34 A6,6 0 0,1 36,28 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36,28 L76,28 A6,6 0 0,1 82,34 L82,82 A6,6 0 0,1 76,88 L36,88 A6,6 0 0,1 30,82 L30,34 A6,6 0 0,1 36,28 Z"
+        android:strokeColor="@color/outline_strong"
+        android:strokeWidth="2" />
+    <!-- Top clip -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M45,22 L67,22 A4,4 0 0,1 71,26 L71,32 A3,3 0 0,1 68,35 L44,35 A3,3 0 0,1 41,32 L41,26 A4,4 0 0,1 45,22 Z" />
+    <!-- Checkmark 1 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M39,50 L43,54 L50,46"
+        android:strokeColor="@color/secondary"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="@color/outline_strong"
+        android:pathData="M56,48 L72,48 A2,2 0 0,1 74,50 L74,50 A2,2 0 0,1 72,52 L56,52 A2,2 0 0,1 54,50 L54,50 A2,2 0 0,1 56,48 Z" />
+    <!-- Checkmark 2 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M39,65 L43,69 L50,61"
+        android:strokeColor="@color/primary"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="@color/outline_strong"
+        android:pathData="M56,63 L72,63 A2,2 0 0,1 74,65 L74,65 A2,2 0 0,1 72,67 L56,67 A2,2 0 0,1 54,65 L54,65 A2,2 0 0,1 56,63 Z" />
+    <!-- Line 3 -->
+    <path
+        android:fillColor="@color/outline"
+        android:pathData="M39,76 L68,76 A2,2 0 0,1 70,78 L70,78 A2,2 0 0,1 68,80 L39,80 A2,2 0 0,1 37,78 L37,78 A2,2 0 0,1 39,76 Z" />
+</vector>
